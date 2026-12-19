@@ -21,7 +21,7 @@ class RingBuffer:
             return False
 
     def is_empty(self):
-
+        return self.count == self.capacity
 
     def enqueue(self,x):
         if self.isfull():
